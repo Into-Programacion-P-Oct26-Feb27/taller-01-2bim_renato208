@@ -3,7 +3,6 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
  */
 package problema02;
-import java.util.Locale;
 /**
  *
  * @author SALASC
@@ -23,11 +22,9 @@ public class Problema02 {
             resultado = String.format("%sOperación(%d) "
                     + "Fahrenheit: %.2f ===> Celcius: %.2f\n",
                     resultado, i, fahrenheit, celsius);
-
-            fahrenheit = fahrenheit + 4;
+            fahrenheit = fahrenheit + 4;  
         }
         System.out.print(resultado);  
     }
-
 }
         
