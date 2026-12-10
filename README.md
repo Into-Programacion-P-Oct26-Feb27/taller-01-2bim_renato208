@@ -1,7 +1,7 @@
 # taller08-2bim
-##Integrantes:
-###-ELIZALDE AVALO BRYAN ALEXANDER
-###-VILLAVICENCIO RIOS RENATO JAZIEL
+## Integrantes:
+### -ELIZALDE AVALO BRYAN ALEXANDER
+### -VILLAVICENCIO RIOS RENATO JAZIEL
 
 ### Problema01 (for)
 Genere una solución en lenguaje java que dé como salida lo siguiente.
