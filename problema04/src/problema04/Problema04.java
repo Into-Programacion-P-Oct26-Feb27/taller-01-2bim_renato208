@@ -30,7 +30,7 @@ public class Problema04 {
         int numRetiros = 0;      
         double totalDepositado = 0;     
         double totalRetirado = 0;       
-        String reporte = "";
+        String reporte = "REPORTE DE OPERACIONES BANCARIAS\n";
         
         System.out.print("Ingrese el nombre del cliente: ");
         nombre = entrada.nextLine();
@@ -39,18 +39,22 @@ public class Problema04 {
         saldoInicial = entrada.nextDouble();
         saldo = saldoInicial;
         
+        reporte = String.format("%s\nCliente: %s\nSaldo inicial: $%.2f\n",
+                reporte, nombre, saldoInicial);
+        
         do {
-            System.out.println("OPERACIONES BANCARIAS\n"
+            System.out.println("\nOPERACIONES BANCARIAS\n\n"
                     + "1. Consultar saldo\n"
                     + "2. Depositar dinero\n"
                     + "3. Retirar dinero\n"
                     + "4. Finalizar operaciones\n\n"
-                    + "Seleccione una opción:\n");
+                    + "Seleccione una opción:");
             opcion = entrada.nextInt();
             
             switch (opcion){
                 case 1:
-                    System.out.printf("Saldo disponible: %.2f\n", saldo);
+                    System.out.printf("Saldo disponible: $%.2f\n", saldo);
+                    consultasSaldo = consultasSaldo + 1;
                     break;
 
                 case 2:
@@ -70,7 +74,7 @@ public class Problema04 {
                     monto = entrada.nextDouble();
                     if (monto <= 0 || monto > saldo) {
                         System.out.println("El monto debe ser mayor que 0"
-                                + "y menor que el saldo actual.");
+                                + " y menor que el saldo actual.");
                     } else {
                         saldo = saldo - monto;
                         numRetiros = numRetiros + 1;
@@ -88,6 +92,17 @@ public class Problema04 {
 
         } while (opcion != 4);
         
+        reporte = String.format("%s\nResumen de operaciones:\n\n"
+                + "Número de consultas de saldo: %d\n"
+                + "Número de depósitos: %d\n"
+                + "Número de retiros: %d\n"
+                + "Total depositado: $%.2f\n"
+                + "Total retirado: $%.2f\n"
+                + "Saldo final: $%.2f\n",
+                reporte, consultasSaldo, numDepositos, numRetiros,
+                totalDepositado, totalRetirado, saldo);
+        
+        System.out.printf("%s", reporte);
     }
     
 }
