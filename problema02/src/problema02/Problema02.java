@@ -14,20 +14,20 @@ public class Problema02 {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        String resultado = ""; 
+        String resultado = "";
         double fahrenheit = 20;
         double celsius;
 
         for (int i = 0; i <= 20; i++) {
             celsius = (fahrenheit - 32) * 5 / 9;
-
-            resultado = resultado + String.format(Locale.forLanguageTag("es-EC"),
-                    "Operación(%d) Fahrenheit: %.2f ===> Celcius: %.2f\n",
-                    i, fahrenheit, celsius);
+            resultado = String.format("%sOperación(%d) "
+                    + "Fahrenheit: %.2f ===> Celcius: %.2f\n",
+                    resultado, i, fahrenheit, celsius);
 
             fahrenheit = fahrenheit + 4;
         }
-
+        
+        
         System.out.print(resultado);  
 
     }
