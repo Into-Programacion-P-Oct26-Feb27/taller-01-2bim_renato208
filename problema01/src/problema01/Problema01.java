@@ -40,7 +40,11 @@ public class Problema01 {
                         suma4 = suma4 + num;
                         break;   
                 }
-                reporte = String.format("%s%d-", reporte, num);
+                if (contador == 4){
+                    reporte = String.format("%s%d", reporte, num);
+                }else{
+                   reporte = String.format("%s%d-", reporte, num);
+                }
                 num = num + i;
             }
         reporte = String.format("%s\n", reporte);
