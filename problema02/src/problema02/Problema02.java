@@ -26,10 +26,7 @@ public class Problema02 {
 
             fahrenheit = fahrenheit + 4;
         }
-        
-        
         System.out.print(resultado);  
-
     }
 
 }
