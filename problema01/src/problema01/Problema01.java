@@ -31,16 +31,16 @@ public class Problema01 {
                         suma1 = suma1 + num;
                         break;
                     case 2: 
-                        suma1 = suma2 + num;
+                        suma2 = suma2 + num;
                         break;
                     case 3: 
-                        suma1 = suma3 + num;
+                        suma3 = suma3 + num;
                         break;
                     case 4: 
-                        suma1 = suma4 + num;
+                        suma4 = suma4 + num;
                         break;   
                 }
-                reporte = String.format("%s-%d", reporte, num);
+                reporte = String.format("%s%d-", reporte, num);
                 num = num + i;
             }
         reporte = String.format("%s\n", reporte);
